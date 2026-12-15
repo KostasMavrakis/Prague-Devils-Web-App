@@ -70,3 +70,15 @@ def load_performance_stats():
 @cache.memoize(expire=300)
 def load_ratings_helper():
    return fetch_worksheet_as_df("Ratings Helper")
+
+@cache.memoize(expire=300)
+def load_reality_check():
+   return fetch_worksheet_as_df("Expectations vs Reality")
+
+@cache.memoize(expire=300)
+def load_race_chart_data():
+   return fetch_worksheet_as_df("Race Chart")
+
+@cache.memoize(expire=300)
+def load_race_team_rankings():
+   return fetch_worksheet_as_df("Team Rankings")
